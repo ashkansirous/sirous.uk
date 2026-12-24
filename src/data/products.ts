@@ -372,8 +372,8 @@ export const products: Product[] = [
         body: 'Books come from the free story store. Behind the grown-ups’ gate sit Books, Store and Settings, plus backup and restore.',
       },
       {
-        title: 'Fifteen languages',
-        body: 'English, Chinese, Spanish, Arabic, French, Portuguese, Russian, German, Japanese, Persian (Farsi), Dutch, Swedish, Danish, Finnish and Norwegian.',
+        title: '22 languages',
+        body: 'English, Chinese, Spanish, Arabic, French, Portuguese, Russian, German, Japanese, Persian (Farsi), Dutch, Swedish, Danish, Finnish, Norwegian, Italian, Polish, Ukrainian, Korean, Turkish, Romanian and Hindi.',
       },
       {
         title: 'Offline, no ads, no accounts',
@@ -395,7 +395,7 @@ export const products: Product[] = [
       {
         image: dinoStep3,
         title: 'Your language.',
-        body: 'Read the same story in any of fifteen languages; here is the same story in German.',
+        body: 'Read the same story in any of 22 languages; here is the same story in German.',
       },
       {
         image: dinoStep4,
