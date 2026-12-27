@@ -336,7 +336,7 @@ export const products: Product[] = [
     tagline:
       'Picture books read aloud with a voice for every character, or your own.',
     description:
-      'For ages 3 to 9. Pick illustrated stories from the free story store and each character is read in their own voice, with the sentence lighting up as it is read. A grown-up can record their own voice for any character in a story, so the child hears family as the wolf or the gingerbread man. Recordings are kept on the device, and in a backup only if a grown-up makes one. Works offline once books are downloaded. No ads, no accounts.',
+      'For ages 3 to 9. Pick illustrated stories from the story store, where some are free, and each character is read in their own voice, with the sentence lighting up as it is read. A grown-up can record their own voice for any character in a story, so the child hears family as the wolf or the gingerbread man. Recordings are kept on the device, and in a backup only if a grown-up makes one. Works offline once books are downloaded. No ads, no accounts.',
     url: 'https://dinoreader.sirous.uk/',
     displayUrl: 'dinoreader.sirous.uk',
     screenshot: dinoShot,
@@ -368,8 +368,8 @@ export const products: Product[] = [
         body: 'Read with the picture only, the text only, or the picture and text together. The sentence lights up as it is read.',
       },
       {
-        title: 'Free story store',
-        body: 'Books come from the free story store. Behind the grown-ups’ gate sit Books, Store and Settings, plus backup and restore.',
+        title: 'Story store',
+        body: 'Some stories are free; others are a one-off in-app purchase or come with an optional subscription. Buying, Books, Store and Settings sit behind the grown-ups’ gate, plus backup and restore.',
       },
       {
         title: 'Fifteen languages',
