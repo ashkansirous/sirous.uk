@@ -369,7 +369,7 @@ export const products: Product[] = [
       },
       {
         title: 'Story store',
-        body: 'Some stories are free; others are a one-off in-app purchase or come with an optional subscription. Buying, Books, Store and Settings sit behind the grown-ups’ gate, plus backup and restore.',
+        body: 'Some stories are free; others are a one-off in-app purchase or come with an optional subscription. Buying, the Store, Playlists and Settings, including backup and restore, sit behind the grown-ups’ gate.',
       },
       {
         title: 'Fifteen languages',
@@ -400,7 +400,7 @@ export const products: Product[] = [
       {
         image: dinoStep4,
         title: 'The grown-ups’ corner.',
-        body: 'Books, Store and Settings sit behind the grown-ups’ gate; the child’s shelf is one tap away.',
+        body: 'The Store, Playlists and Settings sit behind the grown-ups’ gate; the child’s shelf is one tap away.',
       },
     ].map((step) => ({ ...step, alt: `${step.title} ${step.body}` })),
     stack: [
