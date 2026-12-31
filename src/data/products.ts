@@ -336,14 +336,14 @@ export const products: Product[] = [
     tagline:
       'Picture books read aloud with a voice for every character, or your own.',
     description:
-      'For ages 3 to 9. Pick illustrated stories from the story store, where some are free, and each character is read in their own voice, with the sentence lighting up as it is read. A grown-up can record their own voice for any character in a story, so the child hears family as the wolf or the gingerbread man. Recordings are kept on the device, and in a backup only if a grown-up makes one. Works offline once books are downloaded. No ads, no accounts.',
+      'For ages 1 to 9. Pick illustrated stories from the story store; some are free. Each character is read in their own voice, and the sentence lights up as it is read. A grown-up can record their own voice for any character in a story, so the child hears family as the wolf or the gingerbread man. Recordings are kept on the device, and in a backup only if a grown-up makes one. Works offline once books are downloaded. No ads, no accounts.',
     url: 'https://dinoreader.sirous.uk/',
     displayUrl: 'dinoreader.sirous.uk',
     screenshot: dinoShot,
     screenshotAlt:
       "Dino: Kids Books & Stories on a phone: the kids' shelf, My stories, with illustrated story covers to choose from.",
     panel: 'dino',
-    audience: 'For ages 3 to 9',
+    audience: 'For ages 1 to 9',
     platforms: [
       { name: 'Android', status: 'live', note: 'Live on Google Play.', url: DINO_PLAY },
       { name: 'iPhone and iPad', status: 'live', note: 'Live on the App Store.', url: DINO_APP_STORE },
@@ -369,7 +369,7 @@ export const products: Product[] = [
       },
       {
         title: 'Story store',
-        body: 'Some stories are free; others are a one-off in-app purchase or come with an optional subscription. Buying, the Store, Playlists and Settings, including backup and restore, sit behind the grown-ups’ gate.',
+        body: 'Some stories are free, and some can be bought one at a time. An optional subscription opens them all. After a short tour at first setup, the store is behind the grown-ups’ gate.',
       },
       {
         title: 'Fifteen languages',
@@ -400,7 +400,7 @@ export const products: Product[] = [
       {
         image: dinoStep4,
         title: 'The grown-ups’ corner.',
-        body: 'The Store, Playlists and Settings sit behind the grown-ups’ gate; the child’s shelf is one tap away.',
+        body: 'After first setup, the Store, Playlists and Settings sit behind the grown-ups’ gate; the child’s shelf is one tap away.',
       },
     ].map((step) => ({ ...step, alt: `${step.title} ${step.body}` })),
     stack: [
